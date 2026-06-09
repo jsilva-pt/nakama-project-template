@@ -1,4 +1,4 @@
-Nakama Project Template
+Nakama Project Template Test
 ===
 
 > An example project template on how to set up and write custom logic in Nakama server.
